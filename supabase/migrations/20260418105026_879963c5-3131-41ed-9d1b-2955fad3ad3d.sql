@@ -1,0 +1,1 @@
+CREATE TABLE public.test_x (id UUID PRIMARY KEY DEFAULT gen_random_uuid());
